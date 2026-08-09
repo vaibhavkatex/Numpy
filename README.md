@@ -117,9 +117,9 @@ A quick reference guide to the **most commonly used NumPy functions**. Perfect f
 * * – Subtraction
 * * – Multiplication
 * / – Division
-* // – Floor division
+* //– Floor division
 * % – Modulus
-* ** – Power
+* **– Power
 
 
 ## 🎯 Why This Repository?
